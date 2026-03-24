@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediTrust | Advanced Medical Care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">
+                <i class='bx bx-pulse'></i>
+                MediTrust<span class="highlight">+</span>
+            </a>
+            <button class="mobile-toggle" aria-label="Toggle navigation">
+                <i class='bx bx-menu'></i>
+            </button>
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#departments">Departments</a>
+                <a href="#services">Services</a>
+                <a href="#doctors">Doctors</a>
+            </nav>
+            <a href="#" class="btn btn-primary nav-btn" onclick="openAppointmentModal(); return false;">Book
+                Appointment</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-shapes"></div>
+        <div class="container hero-container">
+            <div class="hero-content reveal-left">
+                <div class="badge">
+                    <span class="pulse-dot"></span>
+                    Now Accepting New Patients
+                </div>
+                <h1>Advanced Medical Care for Your <span class="gradient-text">Family's Health</span></h1>
+                <p>Experience world-class healthcare with our team of renowned specialists. We provide exceptional,
+                    compassionate care that puts you and your loved ones first.</p>
+                <div class="hero-actions">
+                    <a href="#" class="btn btn-primary" onclick="openAppointmentModal(); return false;">Book an
+                        Appointment</a>
+                    <a href="#departments" class="btn btn-outline glow-on-hover"><i class='bx bx-play-circle'></i>
+                        Explore Services</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <i class='bx bx-group'></i>
+                        <div>
+                            <h4>15k+</h4>
+                            <p>Happy Patients</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class='bx bx-user-md'></i>
+                        <div>
+                            <h4>120+</h4>
+                            <p>Expert Doctors</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image reveal-right">
+                <div class="image-wrapper">
+                    <img src="hero_medical.png" alt="Medical Team">
+                    <div class="floating-card glass top-card">
+                        <div class="icon-box"><i class='bx bxs-heart-circle'></i></div>
+                        <div>
+                            <p class="fc-title">24/7 Support</p>
+                            <p class="fc-desc">Always here for you</p>
+                        </div>
+                    </div>
+                    <div class="floating-card glass bottom-card">
+                        <div class="icon-box warning"><i class='bx bx-first-aid'></i></div>
+                        <div>
+                            <p class="fc-title">Emergency</p>
+                            <p class="fc-desc">Ready to respond</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container about-container">
+            <div class="about-image reveal-left">
+                <img src="doctor.png" alt="Compassionate Care">
+                <div class="experience-badge gradient-bg">
+                    <h2>25+</h2>
+                    <p>Years of<br>Excellence</p>
+                </div>
+            </div>
+            <div class="about-content reveal-right">
+                <h4 class="section-subtitle">About Our Clinic</h4>
+                <h2 class="section-title">Committed to Exceptional Patient Care</h2>
+                <p class="about-text">At MediTrust, we believe that true healing begins with compassion. Our
+                    state-of-the-art facilities and dedicated medical professionals offer a comprehensive approach to
+                    health and wellness.</p>
+
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class='bx bx-check-shield'></i></div>
+                        <div class="feature-text">
+                            <h4>Medical Excellence</h4>
+                            <p>Award-winning care protocols ensuring the highest standards of safety.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class='bx bx-donate-heart'></i></div>
+                        <div class="feature-text">
+                            <h4>Compassionate Staff</h4>
+                            <p>A caring environment tailored to provide comfort and relief to patients.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#departments" class="btn btn-secondary mt-4">Learn More About Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments section bg-light">
+        <div class="container">
+            <div class="section-header text-center reveal-bottom">
+                <h4 class="section-subtitle">Our Expertise</h4>
+                <h2 class="section-title">Featured Departments</h2>
+                <p>We specialized in various medical disciplines providing advanced treatments.</p>
+            </div>
+
+            <div class="dept-grid">
+                <div class="dept-card reveal-bottom" style="transition-delay: 100ms;">
+                    <div class="dept-icon"><i class='bx bx-heart'></i></div>
+                    <h3>Cardiology</h3>
+                    <p>Comprehensive cardiovascular care with advanced diagnostic techniques.</p>
+                    <a href="#" class="dept-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="dept-card reveal-bottom" style="transition-delay: 200ms;">
+                    <div class="dept-icon"><i class='bx bx-brain'></i></div>
+                    <h3>Neurology</h3>
+                    <p>Expert care specializing in brain and nervous system disorders.</p>
+                    <a href="#" class="dept-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="dept-card reveal-bottom" style="transition-delay: 300ms;">
+                    <div class="dept-icon"><i class='bx bx-bone'></i></div>
+                    <h3>Orthopedics</h3>
+                    <p>Advanced musculoskeletal care focusing on mobility restoration.</p>
+                    <a href="#" class="dept-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="dept-card reveal-bottom" style="transition-delay: 400ms;">
+                    <div class="dept-icon"><i class='bx bx-child'></i></div>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized healthcare in a child-friendly environment.</p>
+                    <a href="#" class="dept-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="dept-card reveal-bottom" style="transition-delay: 500ms;">
+                    <div class="dept-icon"><i class='bx bx-dna'></i></div>
+                    <h3>Oncology</h3>
+                    <p>Multidisciplinary approach offering advanced treatment options.</p>
+                    <a href="#" class="dept-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="dept-card reveal-bottom" style="transition-delay: 600ms;">
+                    <div class="dept-icon"><i class='bx bx-plus-medical'></i></div>
+                    <h3>Emergency Care</h3>
+                    <p>24/7 rapid response capabilities with state-of-the-art equipment.</p>
+                    <a href="#" class="dept-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Dynamic Tabs -->
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-header text-center reveal-bottom">
+                <h4 class="section-subtitle">Excellence In Care</h4>
+                <h2 class="section-title">Specialized Services</h2>
+                <p>Explore our advanced technological capabilities and specialized service offerings.</p>
+            </div>
+
+            <div class="services-wrapper reveal-bottom">
+                <div class="services-nav">
+                    <button class="service-tab active" data-target="cardiology-service">
+                        <i class='bx bx-heart'></i> Cardiology Excellence
+                    </button>
+                    <button class="service-tab" data-target="neurology-service">
+                        <i class='bx bx-brain'></i> Neurology & Brain Health
+                    </button>
+                    <button class="service-tab" data-target="orthopedics-service">
+                        <i class='bx bx-bone'></i> Orthopedic Surgery
+                    </button>
+                    <button class="service-tab" data-target="emergency-service">
+                        <i class='bx bx-plus-medical'></i> Emergency & Trauma
+                    </button>
+                </div>
+
+                <div class="services-content">
+                    <div id="cardiology-service" class="service-pane active fade-in">
+                        <h3>Cardiology Excellence</h3>
+                        <p class="lead-text">Advanced treatments for heart conditions, focusing on non-invasive
+                            procedures and rapid recovery.</p>
+                        <ul class="check-list">
+                            <li><i class='bx bx-check-circle'></i> Advanced Heart Surgery</li>
+                            <li><i class='bx bx-check-circle'></i> Echocardiography & Screening</li>
+                            <li><i class='bx bx-check-circle'></i> 24/7 Cardiac Emergency</li>
+                            <li><i class='bx bx-check-circle'></i> Preventive Cardiology</li>
+                        </ul>
+                    </div>
+
+                    <div id="neurology-service" class="service-pane fade-in">
+                        <h3>Neurology & Brain Health</h3>
+                        <p class="lead-text">Pioneering diagnostic tools and comprehensive treatment plans for all
+                            neurological conditions.</p>
+                        <ul class="check-list">
+                            <li><i class='bx bx-check-circle'></i> Brain Imaging & Diagnostics</li>
+                            <li><i class='bx bx-check-circle'></i> Stroke Treatment Center</li>
+                            <li><i class='bx bx-check-circle'></i> Neurological Rehabilitation</li>
+                            <li><i class='bx bx-check-circle'></i> Sleep Disorders Clinic</li>
+                        </ul>
+                    </div>
+
+                    <div id="orthopedics-service" class="service-pane fade-in">
+                        <h3>Orthopedic Surgery</h3>
+                        <p class="lead-text">Restoring mobility and quality of life with minimally invasive surgical
+                            options and specialized therapy.</p>
+                        <ul class="check-list">
+                            <li><i class='bx bx-check-circle'></i> Joint Replacement Surgery</li>
+                            <li><i class='bx bx-check-circle'></i> Sports Medicine</li>
+                            <li><i class='bx bx-check-circle'></i> Spine Surgery</li>
+                            <li><i class='bx bx-check-circle'></i> Physical Therapy</li>
+                        </ul>
+                    </div>
+
+                    <div id="emergency-service" class="service-pane fade-in">
+                        <h3>Emergency & Trauma Care</h3>
+                        <p class="lead-text">Immediate, life-saving interventions available 24 hours a day, 365 days a
+                            year.</p>
+                        <ul class="check-list">
+                            <li><i class='bx bx-check-circle'></i> 24/7 Emergency Department</li>
+                            <li><i class='bx bx-check-circle'></i> Level 1 Trauma Center</li>
+                            <li><i class='bx bx-check-circle'></i> Intensive Care Units</li>
+                            <li><i class='bx bx-check-circle'></i> Rapid Response Teams</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors -->
+    <section id="doctors" class="doctors section bg-light">
+        <div class="container">
+            <div class="section-header text-center reveal-bottom">
+                <h4 class="section-subtitle">Meet Our Specialists</h4>
+                <h2 class="section-title">Your Health is Our Priority</h2>
+                <p>World-class medical professionals dedicated to providing exceptional care.</p>
+            </div>
+
+            <div class="doctors-grid">
+                <!-- Doctor Card 1 -->
+                <div class="doc-card reveal-bottom" style="transition-delay: 100ms;">
+                    <div class="doc-img-wrapper">
+                        <div class="doc-placeholder bg-gradient-1"><i class='bx bx-user'></i></div>
+                        <div class="doc-social">
+                            <a href="#"><i class='bx bxl-linkedin'></i></a>
+                            <a href="#"><i class='bx bxl-twitter'></i></a>
+                        </div>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. Sarah Mitchell</h3>
+                        <span class="doc-specialty">Cardiology</span>
+                        <p>15+ years experience in advanced cardiac care.</p>
+                        <a href="#" class="btn btn-outline btn-block mt-3">View Profile</a>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 2 -->
+                <div class="doc-card reveal-bottom" style="transition-delay: 200ms;">
+                    <div class="doc-img-wrapper">
+                        <div class="doc-placeholder bg-gradient-2"><i class='bx bx-user'></i></div>
+                        <div class="doc-social">
+                            <a href="#"><i class='bx bxl-linkedin'></i></a>
+                            <a href="#"><i class='bx bxl-twitter'></i></a>
+                        </div>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. Michael Rodriguez</h3>
+                        <span class="doc-specialty">Neurology</span>
+                        <p>12+ years pioneering neuro-diagnostic tools.</p>
+                        <a href="#" class="btn btn-outline btn-block mt-3">View Profile</a>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 3 -->
+                <div class="doc-card reveal-bottom" style="transition-delay: 300ms;">
+                    <div class="doc-img-wrapper">
+                        <div class="doc-placeholder bg-gradient-3"><i class='bx bx-user'></i></div>
+                        <div class="doc-social">
+                            <a href="#"><i class='bx bxl-linkedin'></i></a>
+                            <a href="#"><i class='bx bxl-twitter'></i></a>
+                        </div>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. James Thompson</h3>
+                        <span class="doc-specialty">Orthopedics</span>
+                        <p>20+ years specializing in sports medicine.</p>
+                        <a href="#" class="btn btn-outline btn-block mt-3">View Profile</a>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 4 -->
+                <div class="doc-card reveal-bottom" style="transition-delay: 400ms;">
+                    <div class="doc-img-wrapper">
+                        <div class="doc-placeholder bg-gradient-4"><i class='bx bx-user'></i></div>
+                        <div class="doc-social">
+                            <a href="#"><i class='bx bxl-linkedin'></i></a>
+                            <a href="#"><i class='bx bxl-twitter'></i></a>
+                        </div>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. Emily Chen</h3>
+                        <span class="doc-specialty">Pediatrics</span>
+                        <p>8+ years experience in child health care.</p>
+                        <a href="#" class="btn btn-outline btn-block mt-3">View Profile</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency CTA Banner -->
+    <section class="emergency-cta section">
+        <div class="cta-overlay gradient-bg"></div>
+        <div class="container cta-container reveal-bottom">
+            <div class="cta-content">
+                <h2>Facing a Medical Emergency?</h2>
+                <p>Our emergency responders are fully equipped to handle critical situations 24/7. Don't wait—reach out
+                    immediately if you need urgent care.</p>
+            </div>
+            <div class="cta-action">
+                <a href="tel:911" class="btn btn-lg btn-white pulse-animation">
+                    <i class='bx bxs-phone-call'></i> Call (555) 123-4567
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    <i class='bx bx-pulse'></i>
+                    MediTrust<span class="highlight">+</span>
+                </a>
+                <p>Advanced medical care focused on your well-being, healing, and peace of mind.</p>
+                <div class="social-links mt-4">
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#departments">Departments</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#doctors">Our Doctors</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Departments</h3>
+                <ul>
+                    <li><a href="#">Cardiology</a></li>
+                    <li><a href="#">Neurology</a></li>
+                    <li><a href="#">Orthopedics</a></li>
+                    <li><a href="#">Pediatrics</a></li>
+                    <li><a href="#">Oncology</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contact Info</h3>
+                <ul class="contact-info">
+                    <li><i class='bx bx-map'></i> 123 Health Avenue, Medical City, NY 10012</li>
+                    <li><i class='bx bx-envelope'></i> contact@meditrust.com</li>
+                    <li><i class='bx bx-phone'></i> (555) 123-4567</li>
+                    <li><i class='bx bx-time'></i> Mon - Sun: 24/7 Emergency</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 MediTrust+. All rights reserved. Designed to exceed expectations.</p>
+        </div>
+
+
+
+
+    </footer>
+
+    <!-- Appointment Modal Overlay -->
+    <div class="modal-overlay" id="appointmentModal">
+        <div class="modal-container">
+            <button class="modal-close" id="modalCloseBtn" aria-label="Close">&times;</button>
+
+            <!-- Form View -->
+            <div id="modalFormView">
+                <div class="modal-header">
+                    <div class="modal-icon"><i class='bx bx-calendar-check'></i></div>
+                    <h2>Book an Appointment</h2>
+                    <p>Fill in your details and we'll get back to you shortly.</p>
+                </div>
+                <form id="appointmentForm" class="modal-form" onsubmit="submitAppointment(event)">
+                    <div class="form-group">
+                        <label for="patientName"><i class='bx bx-user'></i> Full Name</label>
+                        <input type="text" id="patientName" placeholder="e.g. John Doe" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="patientAge"><i class='bx bx-id-card'></i> Age</label>
+                            <input type="number" id="patientAge" placeholder="e.g. 30" min="0" max="150" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="patientPhone"><i class='bx bx-phone'></i> Phone Number</label>
+                            <input type="tel" id="patientPhone" placeholder="e.g. +91 98765 43210" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="patientProblem"><i class='bx bx-notepad'></i> Describe Your Problem</label>
+                        <textarea id="patientProblem" rows="3"
+                            placeholder="Briefly describe your symptoms or concern..." required></textarea>
+                    </div>
+                    <div class="form-group toggle-group">
+                        <label class="toggle-label">
+                            <span><i class='bx bx-history'></i> Have you visited a doctor for this problem
+                                before?</span>
+                            <label class="switch">
+                                <input type="checkbox" id="pastVisitToggle" onchange="togglePastVisitDetails()">
+                                <span class="slider"></span>
+                            </label>
+                        </label>
+                    </div>
+                    <div class="form-group past-visit-details" id="pastVisitDetails" style="display:none;">
+                        <label for="pastVisitInfo"><i class='bx bx-detail'></i> Past Visit Details</label>
+                        <textarea id="pastVisitInfo" rows="2"
+                            placeholder="When and where did you visit? What treatment was given?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block btn-submit">
+                        <i class='bx bx-check-circle'></i> Confirm Appointment
+                    </button>
+                </form>
+            </div>
+
+            <!-- Success View -->
+            <div id="modalSuccessView" style="display:none;">
+                <div class="success-content">
+                    <div class="success-icon"><i class='bx bx-check-circle'></i></div>
+                    <h2>Appointment Booked!</h2>
+                    <p>Thank you! Our team will contact you soon to confirm your appointment.</p>
+                    <button class="btn btn-primary" onclick="closeAppointmentModal()">Done</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
